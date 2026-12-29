@@ -1,0 +1,6 @@
+{
+  "name": "TERRANEXAS",
+  "description": "Natural Himalayan Shilajit resin and sun-dried Apricot Kernels from northern Pakistan. Direct WhatsApp ordering in PKR.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
